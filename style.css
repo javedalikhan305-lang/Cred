@@ -11,6 +11,7 @@ body{
     height: 700px;
     width: 1263px;
     margin-top: -120px;
+    /* border: 2px solid red; */
 
 }
     #video-section{
@@ -559,7 +560,8 @@ footer{
 
     .logo-side {
         position: relative;
-        top: -80px;
+        top: -70px;
+        left: -70px;
     }
 
     .crafted {
@@ -679,10 +681,10 @@ footer{
     }
 
     .vd-cercle {
-        width: 100%;
+        width: 150%;
         height: 600px;
         margin-top: 170px;
-        margin-left: -350px;
+        margin-left: -550px;
        
     }
 
